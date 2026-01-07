@@ -1,0 +1,41 @@
+Date : 2026-01-05 21:56:51
+Directory : /home/abhinav/telehealth-backend
+Total : 7 files,  104 codes, 0 comments, 21 blanks, all 125 lines
+
+Languages
++------------+------------+------------+------------+------------+------------+
+| language   | files      | code       | comment    | blank      | total      |
++------------+------------+------------+------------+------------+------------+
+| TypeScript |          7 |        104 |          0 |         21 |        125 |
++------------+------------+------------+------------+------------+------------+
+
+Directories
++------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                           | files      | code       | comment    | blank      | total      |
++------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                              |          7 |        104 |          0 |         21 |        125 |
+| src                                                                                            |          7 |        104 |          0 |         21 |        125 |
+| src/db                                                                                         |          3 |         38 |          0 |          7 |         45 |
+| src/db (Files)                                                                                 |          2 |         14 |          0 |          2 |         16 |
+| src/db/migrations                                                                              |          1 |         24 |          0 |          5 |         29 |
+| src/form                                                                                       |          1 |          0 |          0 |          1 |          1 |
+| src/form/schema                                                                                |          1 |          0 |          0 |          1 |          1 |
+| src/repository                                                                                 |          1 |         42 |          0 |          8 |         50 |
+| src/rpc                                                                                        |          2 |         24 |          0 |          5 |         29 |
+| src/rpc/map                                                                                    |          1 |         17 |          0 |          4 |         21 |
+| src/rpc/procedure                                                                              |          1 |          7 |          0 |          1 |          8 |
++------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| filename                                                                                       | language   | code       | comment    | blank      | total      |
++------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| /home/abhinav/telehealth-backend/src/db/db.d.ts                                                | TypeScript |         10 |          0 |          1 |         11 |
+| /home/abhinav/telehealth-backend/src/db/migrations/1767649098292_create-prescriptions-table.ts | TypeScript |         24 |          0 |          5 |         29 |
+| /home/abhinav/telehealth-backend/src/db/schema.ts                                              | TypeScript |          4 |          0 |          1 |          5 |
+| /home/abhinav/telehealth-backend/src/form/schema/prescription.ts                               | TypeScript |          0 |          0 |          1 |          1 |
+| /home/abhinav/telehealth-backend/src/repository/PrescriptionRepository.ts                      | TypeScript |         42 |          0 |          8 |         50 |
+| /home/abhinav/telehealth-backend/src/rpc/map/appointment.ts                                    | TypeScript |         17 |          0 |          4 |         21 |
+| /home/abhinav/telehealth-backend/src/rpc/procedure/appointment.ts                              | TypeScript |          7 |          0 |          1 |          8 |
+| Total                                                                                          |            |        104 |          0 |         21 |        125 |
++------------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+

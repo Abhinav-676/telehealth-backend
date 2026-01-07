@@ -1,0 +1,7 @@
+"filename", "language", "TypeScript", "comment", "blank", "total"
+"/home/abhinav/telehealth-backend/src/db/db.d.ts", "TypeScript", 1, 0, 0, 1
+"/home/abhinav/telehealth-backend/src/db/migrations/1767594376950_create-appointments-table.ts", "TypeScript", 1, 0, 0, 1
+"/home/abhinav/telehealth-backend/src/form/schema/appointment.ts", "TypeScript", 1, 0, 0, 1
+"/home/abhinav/telehealth-backend/src/repository/AppointmentRepository.ts", "TypeScript", 1, 0, 0, 1
+"/home/abhinav/telehealth-backend/src/rpc/procedure/appointment.ts", "TypeScript", 34, 0, 6, 40
+"Total", "-", 38, 0, 6, 44

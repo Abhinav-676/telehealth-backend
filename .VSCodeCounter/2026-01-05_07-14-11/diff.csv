@@ -1,0 +1,21 @@
+"filename", "language", "JSON", "TypeScript", "JSON with Comments", "Markdown", "JavaScript", "comment", "blank", "total"
+"/home/abhinav/telehealth-backend/docs/procedures.md", "Markdown", 0, 0, 0, 114, 0, 0, 39, 153
+"/home/abhinav/telehealth-backend/jsr.json", "JSON", 6, 0, 0, 0, 0, 0, 0, 6
+"/home/abhinav/telehealth-backend/mod.js", "JavaScript", 0, 0, 0, 0, -1, 0, 0, -1
+"/home/abhinav/telehealth-backend/mod.ts", "TypeScript", 0, 4, 0, 0, 0, 0, 0, 4
+"/home/abhinav/telehealth-backend/package.json", "JSON", 0, 0, 0, 0, 0, 0, -1, -1
+"/home/abhinav/telehealth-backend/src/Error/Unauthorised.ts", "TypeScript", 0, 6, 0, 0, 0, 0, 2, 8
+"/home/abhinav/telehealth-backend/src/bootstrap/bootstrap.ts", "TypeScript", 0, 2, 0, 0, 0, 0, 0, 2
+"/home/abhinav/telehealth-backend/src/db/db.d.ts", "TypeScript", 0, 9, 0, 0, 0, 0, 1, 10
+"/home/abhinav/telehealth-backend/src/db/migrations/1767594376950_create-appointments-table.ts", "TypeScript", 0, 23, 0, 0, 0, 0, 5, 28
+"/home/abhinav/telehealth-backend/src/db/schema.ts", "TypeScript", 0, 4, 0, 0, 0, 0, 1, 5
+"/home/abhinav/telehealth-backend/src/dto/appointment.ts", "TypeScript", 0, 4, 0, 0, 0, 0, 3, 7
+"/home/abhinav/telehealth-backend/src/form/schema/appointment.ts", "TypeScript", 0, 14, 0, 0, 0, 0, 2, 16
+"/home/abhinav/telehealth-backend/src/repository/AppointmentRepository.ts", "TypeScript", 0, 55, 0, 0, 0, 0, 11, 66
+"/home/abhinav/telehealth-backend/src/rpc/map/user.ts", "TypeScript", 0, 1, 0, 0, 0, 0, 0, 1
+"/home/abhinav/telehealth-backend/src/rpc/procedure/appointment.ts", "TypeScript", 0, 6, 0, 0, 0, 0, 2, 8
+"/home/abhinav/telehealth-backend/src/rpc/procedure/user.ts", "TypeScript", 0, 7, 0, 0, 0, 0, 1, 8
+"/home/abhinav/telehealth-backend/src/server.ts", "TypeScript", 0, 9, 0, 0, 0, 0, 0, 9
+"/home/abhinav/telehealth-backend/src/types/express.d.ts", "TypeScript", 0, 10, 0, 0, 0, 0, 1, 11
+"/home/abhinav/telehealth-backend/tsconfig.json", "JSON with Comments", 0, 0, 2, 0, 0, 0, -6, -4
+"Total", "-", 6, 154, 2, 114, -1, 0, 61, 336

@@ -1,0 +1,13 @@
+{
+  "schema": "public",
+  "create-schema": false,
+  "migrations-dir": "./src/db/migrations",
+  "migrations-schema": "public",
+  "create-migrations-schema": false,
+  "migrations-table": "pgmigrations",
+  "migration-filename-format": "timestamp",
+  "migration-file-language": "ts",
+  "check-order": true,
+  "verbose": true,
+  "decamelize": true
+}

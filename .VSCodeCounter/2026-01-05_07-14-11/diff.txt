@@ -1,0 +1,64 @@
+Date : 2026-01-05 07:14:11
+Directory : /home/abhinav/telehealth-backend
+Total : 19 files,  275 codes, 0 comments, 61 blanks, all 336 lines
+
+Languages
++--------------------+------------+------------+------------+------------+------------+
+| language           | files      | code       | comment    | blank      | total      |
++--------------------+------------+------------+------------+------------+------------+
+| TypeScript         |         14 |        154 |          0 |         29 |        183 |
+| Markdown           |          1 |        114 |          0 |         39 |        153 |
+| JSON               |          2 |          6 |          0 |         -1 |          5 |
+| JSON with Comments |          1 |          2 |          0 |         -6 |         -4 |
+| JavaScript         |          1 |         -1 |          0 |          0 |         -1 |
++--------------------+------------+------------+------------+------------+------------+
+
+Directories
++-----------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| path                                                                                          | files      | code       | comment    | blank      | total      |
++-----------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+| .                                                                                             |         19 |        275 |          0 |         61 |        336 |
+| . (Files)                                                                                     |          5 |         11 |          0 |         -7 |          4 |
+| docs                                                                                          |          1 |        114 |          0 |         39 |        153 |
+| src                                                                                           |         13 |        150 |          0 |         29 |        179 |
+| src (Files)                                                                                   |          1 |          9 |          0 |          0 |          9 |
+| src/Error                                                                                     |          1 |          6 |          0 |          2 |          8 |
+| src/bootstrap                                                                                 |          1 |          2 |          0 |          0 |          2 |
+| src/db                                                                                        |          3 |         36 |          0 |          7 |         43 |
+| src/db (Files)                                                                                |          2 |         13 |          0 |          2 |         15 |
+| src/db/migrations                                                                             |          1 |         23 |          0 |          5 |         28 |
+| src/dto                                                                                       |          1 |          4 |          0 |          3 |          7 |
+| src/form                                                                                      |          1 |         14 |          0 |          2 |         16 |
+| src/form/schema                                                                               |          1 |         14 |          0 |          2 |         16 |
+| src/repository                                                                                |          1 |         55 |          0 |         11 |         66 |
+| src/rpc                                                                                       |          3 |         14 |          0 |          3 |         17 |
+| src/rpc/map                                                                                   |          1 |          1 |          0 |          0 |          1 |
+| src/rpc/procedure                                                                             |          2 |         13 |          0 |          3 |         16 |
+| src/types                                                                                     |          1 |         10 |          0 |          1 |         11 |
++-----------------------------------------------------------------------------------------------+------------+------------+------------+------------+------------+
+
+Files
++-----------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
+| filename                                                                                      | language           | code       | comment    | blank      | total      |
++-----------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
+| /home/abhinav/telehealth-backend/docs/procedures.md                                           | Markdown           |        114 |          0 |         39 |        153 |
+| /home/abhinav/telehealth-backend/jsr.json                                                     | JSON               |          6 |          0 |          0 |          6 |
+| /home/abhinav/telehealth-backend/mod.js                                                       | JavaScript         |         -1 |          0 |          0 |         -1 |
+| /home/abhinav/telehealth-backend/mod.ts                                                       | TypeScript         |          4 |          0 |          0 |          4 |
+| /home/abhinav/telehealth-backend/package.json                                                 | JSON               |          0 |          0 |         -1 |         -1 |
+| /home/abhinav/telehealth-backend/src/Error/Unauthorised.ts                                    | TypeScript         |          6 |          0 |          2 |          8 |
+| /home/abhinav/telehealth-backend/src/bootstrap/bootstrap.ts                                   | TypeScript         |          2 |          0 |          0 |          2 |
+| /home/abhinav/telehealth-backend/src/db/db.d.ts                                               | TypeScript         |          9 |          0 |          1 |         10 |
+| /home/abhinav/telehealth-backend/src/db/migrations/1767594376950_create-appointments-table.ts | TypeScript         |         23 |          0 |          5 |         28 |
+| /home/abhinav/telehealth-backend/src/db/schema.ts                                             | TypeScript         |          4 |          0 |          1 |          5 |
+| /home/abhinav/telehealth-backend/src/dto/appointment.ts                                       | TypeScript         |          4 |          0 |          3 |          7 |
+| /home/abhinav/telehealth-backend/src/form/schema/appointment.ts                               | TypeScript         |         14 |          0 |          2 |         16 |
+| /home/abhinav/telehealth-backend/src/repository/AppointmentRepository.ts                      | TypeScript         |         55 |          0 |         11 |         66 |
+| /home/abhinav/telehealth-backend/src/rpc/map/user.ts                                          | TypeScript         |          1 |          0 |          0 |          1 |
+| /home/abhinav/telehealth-backend/src/rpc/procedure/appointment.ts                             | TypeScript         |          6 |          0 |          2 |          8 |
+| /home/abhinav/telehealth-backend/src/rpc/procedure/user.ts                                    | TypeScript         |          7 |          0 |          1 |          8 |
+| /home/abhinav/telehealth-backend/src/server.ts                                                | TypeScript         |          9 |          0 |          0 |          9 |
+| /home/abhinav/telehealth-backend/src/types/express.d.ts                                       | TypeScript         |         10 |          0 |          1 |         11 |
+| /home/abhinav/telehealth-backend/tsconfig.json                                                | JSON with Comments |          2 |          0 |         -6 |         -4 |
+| Total                                                                                         |                    |        275 |          0 |         61 |        336 |
++-----------------------------------------------------------------------------------------------+--------------------+------------+------------+------------+------------+
